@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tragaperras</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+  <aside class="paytable">
+    <h2>Tabla de premios</h2>
+    <ul>
+      <li>🍎 🍎 🍎 → 10 monedas</li>
+      <li>🍉 🍉 🍉 → 20 monedas</li>
+      <li>🍋 🍋 🍋 → 30 monedas</li>
+      <li>🍐 🍐 🍐 → 50 monedas</li>
+      <li>🍒 🍒 🍒 → 80 monedas</li>
+    </ul>
+  </aside>
+
+  <main class="slot-machine">
+
+    <h1>Tragaperras</h1>
+
+    <div class="reels">
+      <div class="reel" id="reel1">🍎</div>
+      <div class="reel" id="reel2">🍉</div>
+      <div class="reel" id="reel3">🍋</div>
+    </div>
+
+    <button id="spin-btn">GIRAR</button>
+
+    <div class="info">
+      Saldo: <span id="saldo">100</span>
+      <div id="mensaje"></div>
+    </div>
+
+    <div class="controls">
+      <button id="add">+50</button>
+      <button id="withdraw">Retirar</button>
+    </div>
+
+  </main>
+</div>
+
+<script src="modelo/slotMachine.js"></script>
+<script src="vista/slotRenderer.js"></script>
+<script src="controller/slotController.js"></script>
+
+</body>
+</html>
